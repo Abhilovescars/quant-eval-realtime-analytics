@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "axios": "^1.13.2",
+    "lightweight-charts": "^5.0.9",
+    "next": "^16.0.8",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-toastify": "^11.0.5"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  }
+}

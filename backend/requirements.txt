@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-socketio[asyncio_server]
+websockets
+pandas
+numpy
+statsmodels
+plotly

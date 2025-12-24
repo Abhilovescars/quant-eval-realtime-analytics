@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Abhiraj/quant-eval/frontend/app/page.js"],"sourcesContent":["import Link from 'next/link'\n\nexport default function Page() {\n  return (\n    <main>\n      <p className=\"mb-4\">Use the Pair Analytics page to view live analytics.</p>\n      <Link href='/pair' className=\"text-blue-600 underline\">Open Pair Analytics</Link>\n    </main>\n  )\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,0PAAC;;0BACC,0PAAC;gBAAE,WAAU;0BAAO;;;;;;0BACpB,0PAAC,sMAAI;gBAAC,MAAK;gBAAQ,WAAU;0BAA0B;;;;;;;;;;;;AAG7D"}}]
+}
